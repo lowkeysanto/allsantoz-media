@@ -24,3 +24,14 @@ Regla: antes de programar, mirar este archivo y el calendario de Metricool de la
 ## Plan de esta sesión (vlogs San Juan, pedido de Lowkey: largos a YouTube + cortos a Shorts, Día 1 → Día 6, cada 1 h 30)
 - Shorts 20/11: D1 12:00 · D2 13:30 (hecho) · D3 15:00 · D4 16:30 · D5 18:00 · D6 19:30 (solo YouTube Short)
 - Largos horizontales (YouTube video): se agregan acá cuando estén renderizados
+
+## Actualización 02/12 (sesión vlogs San Juan)
+- Re-posts Reel+Short San Juan D1–D6 de 1440p: CANCELADOS por Lowkey (ya estaban subidos el 20/11).
+- Largos horizontales 1440p programados en all.santoz (YouTube Vídeo, con portada, capítulos y etiquetas):
+  - 02/12 19:00 · Día 2 · lfs/largo_dia2_v2.mp4
+  - 03/12 19:00 · Día 3 · lfs/largo_dia3_v2.mp4
+  - 04/12 19:00 · Día 4 · lfs/largo_dia4_v2.mp4
+  - 05/12 19:00 · Día 5 · lfs/largo_dia5_v3.mp4 (Metricool rechaza archivos de más de ~1,7 GB)
+  - 06/12 19:00 · Día 6 · lfs/largo_dia6_v2.mp4
+- Siguiente (pedido de Lowkey: seguir en orden cronológico): San Juan Día 7 + Dique, después Mendoza, Chile, Córdoba, Rosario, Montevideo.
+  Formato nuevo: vertical ≤1:30 y horizontal ≤15:00, SIN subtítulos, 1440p. Por eso dia7_reel_vlog.mp4 y chile_noche1_dia1_reel.mp4 (con subtítulos, 1080) se rehacen.
