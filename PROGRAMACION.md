@@ -35,3 +35,18 @@ Regla: antes de programar, mirar este archivo y el calendario de Metricool de la
   - 06/12 19:00 · Día 6 · lfs/largo_dia6_v2.mp4
 - Siguiente (pedido de Lowkey: seguir en orden cronológico): San Juan Día 7 + Dique, después Mendoza, Chile, Córdoba, Rosario, Montevideo.
   Formato nuevo: vertical ≤1:30 y horizontal ≤15:00, SIN subtítulos, 1440p. Por eso dia7_reel_vlog.mp4 y chile_noche1_dia1_reel.mp4 (con subtítulos, 1080) se rehacen.
+
+## Listos para programar (03/12, sesión vlogs) · 1080 sin subtítulos · falta conectar Chrome para cargarlos en Metricool
+| Fecha propuesta | Pieza | Archivo LFS | Portada |
+|---|---|---|---|
+| 07/12 13:00 | Reel+Short Dique Punta Negra | lfs/reel_dique.mp4 | – |
+| 07/12 19:00 | YouTube largo Dique (9:55) | lfs/largo_dique.mp4 | portadas/portada_dique.jpg |
+| 08/12 13:00 | Reel+Short Día 7 | lfs/reel_dia7.mp4 | – |
+| 08/12 19:00 | YouTube largo Día 7 (6:26) | lfs/largo_dia7.mp4 | portadas/portada_dia7.jpg |
+| 09/12 13:00 | Reel+Short Mendoza Día 1 | lfs/reel_mza_d1.mp4 | – |
+| 09/12 19:00 | YouTube largo Mendoza Día 1 (5:58) | lfs/largo_mza_d1.mp4 | portadas/portada_mza_d1.jpg |
+| 10/12 13:00 | Reel+Short Open Mic Mendoza | lfs/reel_mza_d2.mp4 | – |
+| 10/12 19:00 | YouTube largo Open Mic Mendoza (6:22) | lfs/largo_mza_d2.mp4 | portadas/portada_mza_d2.jpg |
+| 11/12 13:00 | Reel+Short cruce a Chile | lfs/reel_chile_ida.mp4 | – |
+| 11/12 19:00 | YouTube largo cruce a Chile (7:51) | lfs/largo_chile_ida.mp4 | portadas/portada_chile_ida.jpg |
+Textos/SEO: work/seo_d7.json (sesión vlogs). dia7_reel_vlog.mp4 y chile_noche1_dia1_reel.mp4 quedan reemplazados por estos.
