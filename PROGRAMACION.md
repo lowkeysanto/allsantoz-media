@@ -36,7 +36,7 @@ Regla: antes de programar, mirar este archivo y el calendario de Metricool de la
 - Siguiente (pedido de Lowkey: seguir en orden cronológico): San Juan Día 7 + Dique, después Mendoza, Chile, Córdoba, Rosario, Montevideo.
   Formato nuevo: vertical ≤1:30 y horizontal ≤15:00, SIN subtítulos, 1440p. Por eso dia7_reel_vlog.mp4 y chile_noche1_dia1_reel.mp4 (con subtítulos, 1080) se rehacen.
 
-## Listos para programar (03/12, sesión vlogs) · 1080 sin subtítulos · falta conectar Chrome para cargarlos en Metricool
+## PROGRAMADOS en Metricool all.santoz (03/12) · 1080 sin subtítulos · Reel IG + Short YT a las 13:00, largo YT a las 19:00 · verificado en calendario
 | Fecha propuesta | Pieza | Archivo LFS | Portada |
 |---|---|---|---|
 | 07/12 13:00 | Reel+Short Dique Punta Negra | lfs/reel_dique.mp4 | – |
@@ -50,3 +50,7 @@ Regla: antes de programar, mirar este archivo y el calendario de Metricool de la
 | 11/12 13:00 | Reel+Short cruce a Chile | lfs/reel_chile_ida.mp4 | – |
 | 11/12 19:00 | YouTube largo cruce a Chile (7:51) | lfs/largo_chile_ida.mp4 | portadas/portada_chile_ida.jpg |
 Textos/SEO: work/seo_d7.json (sesión vlogs). dia7_reel_vlog.mp4 y chile_noche1_dia1_reel.mp4 quedan reemplazados por estos.
+
+## Próximo
+- Chile en orden: 1era noche + Día 1, Día 2, Día 3, Día 4, Open Mic, Despedida → desde 12/12 (Reel+Short 13:00, largo 19:00). Ojo: plan gratis de Metricool = 20 publicaciones/mes.
+- Después: Córdoba, Rosario, Montevideo.
