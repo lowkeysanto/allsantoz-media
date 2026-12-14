@@ -54,3 +54,8 @@ Textos/SEO: work/seo_d7.json (sesión vlogs). dia7_reel_vlog.mp4 y chile_noche1_
 ## Próximo
 - Chile en orden: 1era noche + Día 1, Día 2, Día 3, Día 4, Open Mic, Despedida → desde 12/12 (Reel+Short 13:00, largo 19:00). Ojo: plan gratis de Metricool = 20 publicaciones/mes.
 - Después: Córdoba, Rosario, Montevideo.
+
+## Chile · 1era noche + Día 1 (13/12)
+- 14/12 13:00 · Reel IG + Short YT: lfs/reel_chile_d1.mp4 — programado
+- 14/12 19:00 · Largo YT (8:48, portada_chile_d1): lfs/largo_chile_d1.mp4 — programado
+- Ojo: otro flujo programó en All Santoz "ALL SANTOZ TOUR 2026 · SANTIAGO" Día 1/2/3/Projazz (14–17/12 19:00). Con eso diciembre pasa el límite de 20 del plan gratis.
