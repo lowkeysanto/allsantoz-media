@@ -59,3 +59,13 @@ Textos/SEO: work/seo_d7.json (sesión vlogs). dia7_reel_vlog.mp4 y chile_noche1_
 - 14/12 13:00 · Reel IG + Short YT: lfs/reel_chile_d1.mp4 — programado
 - 14/12 19:00 · Largo YT (8:48, portada_chile_d1): lfs/largo_chile_d1.mp4 — programado
 - Ojo: otro flujo programó en All Santoz "ALL SANTOZ TOUR 2026 · SANTIAGO" Día 1/2/3/Projazz (14–17/12 19:00). Con eso diciembre pasa el límite de 20 del plan gratis.
+
+## LISTOS PARA PROGRAMAR (15/12) · falta sesión de Metricool en Chrome 2
+| Pieza | Archivo | Portada | Textos |
+|---|---|---|---|
+| Reel+Short Chile Día 2 (1:24) | lfs/reel_chile_d2.mp4 | – | tools/seo_chile_d2.json |
+| Largo YT Chile Día 2 (10:11) | lfs/largo_chile_d2.mp4 | portadas/portada_chile_d2.jpg | tools/desc_chile_d2.txt |
+| Reel+Short Chile Día 4 (1:19) | lfs/reel_chile_d4.mp4 | – | tools/seo_chile_d4.json |
+| Largo YT Chile Día 4 (7:56) | lfs/largo_chile_d4.mp4 | portadas/portada_chile_d4.jpg | tools/desc_chile_d4.txt |
+Nota: la carpeta Chile "Día 3" eran más clips del mismo día de la fecha; quedaron dentro del largo de Día 2.
+En proceso: Despedida de Chile, Córdoba Día 1+2.
