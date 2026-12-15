@@ -67,4 +67,4 @@ if __name__ == "__main__":
             files.append(f); t += d
         print("reel", round(t, 1), flush=True)
         cat = concat(spec["name"] + "_reel", files)
-        finalize(spec["name"] + "_reel", cat, "v", titles)
+        finalize(spec["name"] + "_reel", cat, "v", titles, nosubs=spec.get("nosubs", False))
