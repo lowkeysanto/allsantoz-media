@@ -38,3 +38,8 @@ gen('rosario','spec_rosario.json',{"IMG_8867":"Llegamos a Rosario","IMG_8873":"S
  "#AllSantozTour #Rosario #OpenMic #ArtistasIndependientes #Vlog #GiraMusical #Argentina",
  "Open Mic en Rosario: la quinta fecha 🎤 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Rosario","Open Mic Rosario","Somos Música","artistas de Rosario","vlog de gira"],
  "Fecha 5 en Rosario 🎤 llegamos a las 5 AM y se hizo el Open Mic en Somos Música #AllSantozTour #OpenMic #Rosario","Open Mic en Rosario 🎤 | ALL SANTOZ TOUR #Shorts")
+gen('mvd_d23','spec_mvd_d23.json',{"IMG_9192":"Rumbo a Montevideo","IMG_9199":"Tercer país","IMG_9208":"Primer día en Montevideo","IMG_9211":"La Favorita","IMG_9224":"Picnic en el Prado","IMG_9239":"Visita al estudio","IMG_9249":"La rambla","IMG_9257":"Parque Rodó","IMG_9261":"Feria de emprendedores"},
+ "Cruzamos a Uruguay: el tercer país del ALL SANTOZ TOUR. Primer día en Montevideo con comida de La Favorita, picnic en el Prado, visita a un estudio, atardecer en la rambla y una feria de emprendedores buscando artistas.",
+ "#AllSantozTour #Montevideo #Uruguay #Vlog #GiraMusical #ArtistasIndependientes",
+ "Llegamos a Montevideo: el tercer país del tour 🇺🇾 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Montevideo","Uruguay","Rambla de Montevideo","Parque Rodó","vlog de gira"],
+ "Tercer país del tour 🇺🇾 primer día en Montevideo: rambla, atardecer y búsqueda de artistas #AllSantozTour #Montevideo #Uruguay","Llegamos a Montevideo 🇺🇾 | ALL SANTOZ TOUR #Shorts")
