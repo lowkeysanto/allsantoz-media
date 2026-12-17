@@ -49,3 +49,8 @@ gen('mvd_d45','spec_mvd_d45.json',{"IMG_9289":"La mansión","IMG_9295":"Stream e
  "#AllSantozTour #Montevideo #Uruguay #OpenMic #ArtistasIndependientes #Vlog #GiraMusical",
  "La sexta fecha en Montevideo 🇺🇾🎤 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Montevideo","Open Mic Montevideo","artistas uruguayos","Uruguay","vlog de gira"],
  "Misiones secundarias del día de la fecha en Montevideo 🇺🇾 comida para los artistas y el jurado antes del Open Mic #AllSantozTour #Montevideo #Uruguay","Misiones secundarias en Montevideo 🇺🇾 | ALL SANTOZ TOUR #Shorts")
+gen('mvd_d67','spec_mvd_d67.json',{"IMG_9376":"Chau Montevideo","IMG_9361":"Asado en familia","IMG_9365":"Día de playa","IMG_9372":"La última despedida"},
+ "Los últimos días del ALL SANTOZ TOUR en Uruguay: festejo después de la fecha, asado en familia, un día de playa en Montevideo, la despedida de los amigos uruguayos y la vuelta a Buenos Aires para el cierre de la gira.",
+ "#AllSantozTour #Montevideo #Uruguay #BuenosAires #Vlog #GiraMusical",
+ "Chau Montevideo: la despedida de Uruguay 🇺🇾 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Montevideo","Uruguay","playa Montevideo","Buenos Aires","vlog de gira"],
+ "Chau Montevideo 🇺🇾 la fecha fue increíble, gracias a todos por ser parte. Nos vemos en Buenos Aires 🎤 #AllSantozTour #Montevideo #Uruguay","Chau Montevideo 🇺🇾 | ALL SANTOZ TOUR #Shorts")
