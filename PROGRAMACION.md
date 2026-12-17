@@ -69,3 +69,13 @@ Textos/SEO: work/seo_d7.json (sesión vlogs). dia7_reel_vlog.mp4 y chile_noche1_
 | Largo YT Chile Día 4 (7:56) | lfs/largo_chile_d4.mp4 | portadas/portada_chile_d4.jpg | tools/desc_chile_d4.txt |
 Nota: la carpeta Chile "Día 3" eran más clips del mismo día de la fecha; quedaron dentro del largo de Día 2.
 En proceso: Despedida de Chile, Córdoba Día 1+2.
+
+## BUFFER (desde 17/12, pedido de Lowkey: "usá Buffer para subir todo") · sesión vlogs (largos + reels sin subtítulos)
+Buffer está logueado en el Chrome "Browser 2". Canales: YouTube All Santoz + IG all.santoz.
+OJO: Buffer deja 1 sola publicación de YouTube por día (Short o Video cuentan igual) y el plan gratis tiene 10 en cola por canal.
+Reparto de días de YouTube para no pisarnos: esta sesión (largos) usa los días IMPARES de diciembre a las 19:00 (19, 21, 23, 25, 27, 29, 31); los días PARES quedan libres para los Shorts del otro flujo (Santiago día a día, 19:00).
+Los Reels de esta sesión van a IG a las 13:00 (IG no tiene ese límite), con colab @lowkeysanto.stz. Los Shorts de YouTube de estos reels no entran por el límite diario.
+| Fecha | Canal | Pieza | Archivo | Estado |
+|---|---|---|---|---|
+| 17/12 13:00 | IG Reel | Chile Día 2 (fecha) | lfs/reel_chile_d2.mp4 | programado |
+| 19/12 19:00 | YT Video | Chile Día 2 (10:11) | lfs/largo_chile_d2.mp4 | programado (sin portada: Buffer no permite miniatura) |
