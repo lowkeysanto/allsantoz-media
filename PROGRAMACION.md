@@ -79,3 +79,13 @@ Los Reels de esta sesión van a IG a las 13:00 (IG no tiene ese límite), con co
 |---|---|---|---|---|
 | 17/12 13:00 | IG Reel | Chile Día 2 (fecha) | lfs/reel_chile_d2.mp4 | programado |
 | 19/12 19:00 | YT Video | Chile Día 2 (10:11) | lfs/largo_chile_d2.mp4 | programado (sin portada: Buffer no permite miniatura) |
+| 21/12 13:00 | IG Reel | Chile Día 4 | lfs/reel_chile_d4.mp4 | programado |
+| 21/12 19:00 | YT Video | Chile Día 4 (7:56) | lfs/largo_chile_d4.mp4 | programado |
+| 23/12 13:00 | IG Reel | Chau Chile | lfs/reel_chile_desp.mp4 | programado |
+| 23/12 19:00 | YT Video | Chau Chile (4:00) | lfs/largo_chile_desp.mp4 | programado |
+| 25/12 13:00 | IG Reel | Córdoba Día 1+2 | lfs/reel_cba_d12.mp4 | programado |
+| 25/12 19:00 | YT Video | Córdoba Día 1+2 | (re-render: un plano de IMG_8611 estaba dado vuelta) | pendiente |
+| 27/12 13:00 | IG Reel | Córdoba fecha 4 | lfs/reel_cba_d3.mp4 | programado |
+| 27/12 19:00 | YT Video | Córdoba fecha 4 (7:20) | lfs/vlog_cba_d3_youtube.mp4 | programado |
+| 29/12 13:00 | IG Reel | Últimos días en Córdoba | lfs/vlog_cba_d47_reel.mp4 | programado |
+| 29/12 19:00 | YT Video | Últimos días en Córdoba | renderizando | pendiente |
