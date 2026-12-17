@@ -7,7 +7,7 @@ os.makedirs(SEG, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 FONT = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
 SIZE = {"v": (1080, 1920), "h": (1920, 1080)}
 
-HDR = "zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=0,zscale=t=bt709:m=bt709:r=tv"
+HDR = "zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=2,zscale=t=bt709:m=bt709:r=tv"
 _paths = {}
 
 

@@ -84,8 +84,15 @@ Los Reels de esta sesión van a IG a las 13:00 (IG no tiene ese límite), con co
 | 23/12 13:00 | IG Reel | Chau Chile | lfs/reel_chile_desp.mp4 | programado |
 | 23/12 19:00 | YT Video | Chau Chile (4:00) | lfs/largo_chile_desp.mp4 | programado |
 | 25/12 13:00 | IG Reel | Córdoba Día 1+2 | lfs/reel_cba_d12.mp4 | programado |
-| 25/12 19:00 | YT Video | Córdoba Día 1+2 | (re-render: un plano de IMG_8611 estaba dado vuelta) | pendiente |
+| 25/12 19:00 | YT Video | Córdoba Día 1+2 | lfs/largo_cba_d12.mp4 | subido al composer el 17/12, VERIFICAR que quedó programado (se cortó la extensión) |
 | 27/12 13:00 | IG Reel | Córdoba fecha 4 | lfs/reel_cba_d3.mp4 | programado |
 | 27/12 19:00 | YT Video | Córdoba fecha 4 (7:20) | lfs/vlog_cba_d3_youtube.mp4 | programado |
 | 29/12 13:00 | IG Reel | Últimos días en Córdoba | lfs/vlog_cba_d47_reel.mp4 | programado |
 | 29/12 19:00 | YT Video | Últimos días en Córdoba | renderizando | pendiente |
+| 31/12 | IG Reel + YT Video | Rumbo a Rosario | renderizando | pendiente |
+| 02/01 13:00 | IG Reel | Rosario fecha 5 | lfs/reel_rosario.mp4 | programado |
+| 02/01 19:00 | YT Video | Rosario fecha 5 (4:15) | lfs/largo_rosario.mp4 | programado |
+| 04/01, 06/01, 08/01 | IG + YT | Montevideo Día 2+3 / Fecha 6 / Chau Montevideo | renderizando (specs en tools/) | pendiente |
+
+Pedido 17/12 18:39: colab SIEMPRE con @lowkeysanto.stz; etiquetar en el texto a las personas que aparecen (equipo: @lusannnn_ @borjatrece.stz @yasdoit). Los reels ya programados del 21/12 al 02/01 tienen colab pero les falta sumar las menciones del equipo: editarlos en Buffer.
+Color: desde ahora los renders usan tonemap mobius desat=2 (más natural en pieles y luces fuertes).
