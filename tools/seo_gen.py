@@ -4,6 +4,7 @@ def gen(key,spec,ch,intro,hashtags,title,tags,reel,short):
     for c in s['long']:
         if c['name'] in ch and c['name'] not in seen: out.append(f"{int(t//60)}:{int(t%60):02d} {ch[c['name']]}"); seen.add(c['name'])
         t+=sum(b-a for a,b in c['keep'])
+    if out: out[0]="0:00 "+out[0].split(" ",1)[1]
     chap="\n".join(out)
     desc=f"""{intro}
 
@@ -28,7 +29,7 @@ gen('cba_d47','spec_cba_d47.json',{"IMG_8735":"Últimos días en Córdoba","IMG_
  "#AllSantozTour #Cordoba #Vlog #GiraMusical #Argentina",
  "Últimos días en Córdoba antes de Rosario | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Córdoba","Nueva Córdoba","vlog Córdoba","vlog de gira"],
  "Últimos días en Córdoba 🌙 paseo, risas y la última noche antes de Rosario #AllSantozTour #Cordoba","Últimos días en Córdoba | ALL SANTOZ TOUR #Shorts")
-gen('yendo_rosario','spec_yendo_rosario.json',{"IMG_8827":"Rumbo a Rosario","IMG_8836":"Se nos quedó el auto","IMG_8838":"Llega la grúa","IMG_8856":"Una porción para alguien","IMG_8860":"Varados en Río Segundo","IMG_8862":"Llegamos a Rosario"},
+gen('yendo_rosario','spec_yendo_rosario.json',{"IMG_8827":"Rumbo a Rosario","IMG_8836":"Se nos quedó el auto","IMG_8838":"Llega la grúa","IMG_8860":"Varados en Río Segundo","IMG_8862":"Llegamos a Rosario"},
  "Salimos de Córdoba rumbo a Rosario y se nos quedó el auto en la ruta: grúa, un micro que nos dejó varados en Río Segundo, vuelta a la terminal y, por fin, llegada a Rosario a las 5 de la mañana.",
  "#AllSantozTour #Rosario #Cordoba #RoadTrip #Vlog #GiraMusical",
  "Se nos rompió el auto camino a Rosario 🚗 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Córdoba a Rosario","road trip","auto roto","vlog de gira"],
@@ -43,3 +44,8 @@ gen('mvd_d23','spec_mvd_d23.json',{"IMG_9192":"Rumbo a Montevideo","IMG_9199":"T
  "#AllSantozTour #Montevideo #Uruguay #Vlog #GiraMusical #ArtistasIndependientes",
  "Llegamos a Montevideo: el tercer país del tour 🇺🇾 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Montevideo","Uruguay","Rambla de Montevideo","Parque Rodó","vlog de gira"],
  "Tercer país del tour 🇺🇾 primer día en Montevideo: rambla, atardecer y búsqueda de artistas #AllSantozTour #Montevideo #Uruguay","Llegamos a Montevideo 🇺🇾 | ALL SANTOZ TOUR #Shorts")
+gen('mvd_d45','spec_mvd_d45.json',{"IMG_9289":"La mansión","IMG_9295":"Stream en Montevideo","IMG_9305":"La sexta fecha","IMG_9308":"Misiones secundarias","IMG_9337":"Llegan los artistas","IMG_9348":"Antes del Open Mic"},
+ "La sexta fecha del ALL SANTOZ TOUR en Montevideo: stream en La Mansión, misiones secundarias antes del show (comida de Burger Time para artistas y jurado, planillas y la costa de Punta Carrasco) y los artistas uruguayos que llegaron al Open Mic.",
+ "#AllSantozTour #Montevideo #Uruguay #OpenMic #ArtistasIndependientes #Vlog #GiraMusical",
+ "La sexta fecha en Montevideo 🇺🇾🎤 | ALL SANTOZ TOUR",["All Santoz","All Santoz Tour","Lowkey Santo","Montevideo","Open Mic Montevideo","artistas uruguayos","Uruguay","vlog de gira"],
+ "Misiones secundarias del día de la fecha en Montevideo 🇺🇾 comida para los artistas y el jurado antes del Open Mic #AllSantozTour #Montevideo #Uruguay","Misiones secundarias en Montevideo 🇺🇾 | ALL SANTOZ TOUR #Shorts")
