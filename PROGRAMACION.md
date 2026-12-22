@@ -120,8 +120,10 @@ Hosting temporal: storage.to (vence 25/12). Shorts 13:00 · Largos 19:00 (hora A
 | 27/12 | Se nos rompió el auto ✅ | Rumbo a Rosario ✅ |
 | 28/12 | Rosario ✅ | Rosario ✅ |
 | 29/12 | Montevideo 2+3 ✅ | Montevideo 2+3 ✅ |
-| 30/12 | Montevideo fecha 6 ✅ | Montevideo fecha 6 ✅ programado (verificar que la carga terminó) |
-| 31/12 | Chau Montevideo ⏳ | Chau Montevideo ⏳ |
+| 30/12 | Montevideo fecha 6 ✅ | Montevideo fecha 6 ✅ |
+| 31/12 | Chau Montevideo ✅ | Chau Montevideo ✅ |
 Shorts con línea "El vlog completo de este día está en YouTube, en el canal de All Santoz". Reels de IG: pendiente cupo en Buffer.
 
 Pendiente: largo MVD fecha 6 (storage.to 0Ec4vcBdu) y Chau Montevideo short/largo (txFTYrY6Q / 7jQCYqGwo) antes del 25/12. Revisar y borrar borrador fallido "La sexta fecha en Montevideo" en Studio. Chrome 2 se desconectó por falta de memoria: recargar Studio antes de seguir.
+
+22/12 noche: las 19 piezas quedaron programadas en YouTube (All Santoz). Pendiente: reels de IG cuando Buffer libere cupo.
