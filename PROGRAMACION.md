@@ -96,3 +96,8 @@ Los Reels de esta sesión van a IG a las 13:00 (IG no tiene ese límite), con co
 
 Pedido 17/12 18:39: colab SIEMPRE con @lowkeysanto.stz; etiquetar en el texto a las personas que aparecen (equipo: @lusannnn_ @borjatrece.stz @yasdoit). Los reels ya programados del 21/12 al 02/01 tienen colab pero les falta sumar las menciones del equipo: editarlos en Buffer.
 Color: desde ahora los renders usan tonemap mobius desat=2 (más natural en pieles y luces fuertes).
+
+## 22/12 · CAMBIOS IMPORTANTES
+- Lowkey (21/12): el color quemado / blancos reventados NO se sube nunca más. Causa: tonemap HLG->SDR con npl=100. Nuevo pipeline (render.py): npl=203 + tonemap hable desat=0 + eq gamma 1.08. Todo lo programado del 23/12 al 02/01 tiene el color viejo: pasarlo a Borradores en Buffer y reemplazar con los renders nuevos.
+- Projazz (Reel+Short del 17/12) quedó en Borradores. Reedición lista (local /home/claude/pj/reel_projazz_v2.mp4, 66 s): zoom vertical al que habla en cada frase (Borja / Lowkey), color nuevo, hook "lo que tiene Claude es que se mete en tu computadora y trabaja".
+- GitHub LFS sin cuota ("exceeded its LFS budget"): no se pueden subir ni bajar videos nuevos por lfs/. Los renders nuevos quedan locales hasta resolver el hosting (subir cuota LFS es decisión/pago de Lowkey).
