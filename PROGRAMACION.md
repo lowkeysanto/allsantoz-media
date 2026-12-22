@@ -106,3 +106,20 @@ Color: desde ahora los renders usan tonemap mobius desat=2 (más natural en piel
 Chau Chile, Córdoba 1+2, Córdoba fecha 4, Últimos días en Córdoba, Rumbo a Rosario, Rosario, Montevideo Día 2+3, Montevideo fecha 6 (Burger Time), Chau Montevideo: reel + largo cada uno. Más Reel Projazz v2.
 Buffer: mis 9 posts con color viejo pasaron a Borradores (23/12 → 02/01). El largo Chile D2 del 19/12 quedó en error por límite diario de YouTube.
 Pendiente: hosting para pasar los videos a Buffer (GitHub LFS sin cuota). Cuando se resuelva: subir uno por día alternando con el otro flujo, colab @lowkeysanto.stz + menciones @lusannnn_ @borjatrece.stz @yasdoit.
+
+## 22/12 · SUBIDA DIRECTA A YOUTUBE STUDIO (All Santoz) — color corregido
+Buffer lleno (10/10) y con límite 1 YouTube/día → subo directo en Studio (con portada, tags, capítulos).
+Hosting temporal: storage.to (vence 25/12). Shorts 13:00 · Largos 19:00 (hora Argentina).
+| Fecha | Short 13:00 | Largo 19:00 |
+|---|---|---|
+| 22/12 | Projazz v2 (18:00) ✅ | — |
+| 23/12 | Chau Chile ✅ | Chau Chile ✅ |
+| 24/12 | Llegamos a Córdoba ✅ | Córdoba 1+2 ✅ |
+| 25/12 | Open Mic Córdoba ✅ | Córdoba fecha 4 ✅ |
+| 26/12 | Últimos días Córdoba ✅ | Últimos días Córdoba ✅ |
+| 27/12 | Se nos rompió el auto ✅ | Rumbo a Rosario (subiendo) |
+| 28/12 | Rosario | Rosario |
+| 29/12 | Montevideo 2+3 | Montevideo 2+3 |
+| 30/12 | Montevideo fecha 6 | Montevideo fecha 6 |
+| 31/12 | Chau Montevideo | Chau Montevideo |
+Shorts con línea "El vlog completo de este día está en YouTube, en el canal de All Santoz". Reels de IG: pendiente cupo en Buffer.
