@@ -101,3 +101,8 @@ Color: desde ahora los renders usan tonemap mobius desat=2 (más natural en piel
 - Lowkey (21/12): el color quemado / blancos reventados NO se sube nunca más. Causa: tonemap HLG->SDR con npl=100. Nuevo pipeline (render.py): npl=203 + tonemap hable desat=0 + eq gamma 1.08. Todo lo programado del 23/12 al 02/01 tiene el color viejo: pasarlo a Borradores en Buffer y reemplazar con los renders nuevos.
 - Projazz (Reel+Short del 17/12) quedó en Borradores. Reedición lista (local /home/claude/pj/reel_projazz_v2.mp4, 66 s): zoom vertical al que habla en cada frase (Borja / Lowkey), color nuevo, hook "lo que tiene Claude es que se mete en tu computadora y trabaja".
 - GitHub LFS sin cuota ("exceeded its LFS budget"): no se pueden subir ni bajar videos nuevos por lfs/. Los renders nuevos quedan locales hasta resolver el hosting (subir cuota LFS es decisión/pago de Lowkey).
+
+## 22/12 · RENDERS NUEVOS (color corregido) LISTOS, LOCALES (/home/claude/out)
+Chau Chile, Córdoba 1+2, Córdoba fecha 4, Últimos días en Córdoba, Rumbo a Rosario, Rosario, Montevideo Día 2+3, Montevideo fecha 6 (Burger Time), Chau Montevideo: reel + largo cada uno. Más Reel Projazz v2.
+Buffer: mis 9 posts con color viejo pasaron a Borradores (23/12 → 02/01). El largo Chile D2 del 19/12 quedó en error por límite diario de YouTube.
+Pendiente: hosting para pasar los videos a Buffer (GitHub LFS sin cuota). Cuando se resuelva: subir uno por día alternando con el otro flujo, colab @lowkeysanto.stz + menciones @lusannnn_ @borjatrece.stz @yasdoit.
