@@ -120,7 +120,7 @@ Hosting temporal: storage.to (vence 25/12). Shorts 13:00 · Largos 19:00 (hora A
 | 27/12 | Se nos rompió el auto ✅ | Rumbo a Rosario ✅ |
 | 28/12 | Rosario ✅ | Rosario ✅ |
 | 29/12 | Montevideo 2+3 ✅ | Montevideo 2+3 ✅ |
-| 30/12 | Montevideo fecha 6 ✅ | Montevideo fecha 6 ⏳ (falló: Chrome sin memoria) |
+| 30/12 | Montevideo fecha 6 ✅ | Montevideo fecha 6 ✅ programado (verificar que la carga terminó) |
 | 31/12 | Chau Montevideo ⏳ | Chau Montevideo ⏳ |
 Shorts con línea "El vlog completo de este día está en YouTube, en el canal de All Santoz". Reels de IG: pendiente cupo en Buffer.
 
