@@ -127,3 +127,13 @@ Shorts con línea "El vlog completo de este día está en YouTube, en el canal d
 Pendiente: largo MVD fecha 6 (storage.to 0Ec4vcBdu) y Chau Montevideo short/largo (txFTYrY6Q / 7jQCYqGwo) antes del 25/12. Revisar y borrar borrador fallido "La sexta fecha en Montevideo" en Studio. Chrome 2 se desconectó por falta de memoria: recargar Studio antes de seguir.
 
 22/12 noche: las 19 piezas quedaron programadas en YouTube (All Santoz). Pendiente: reels de IG cuando Buffer libere cupo.
+
+## 23/12 · REEDICIÓN CÓRDOBA / ROSARIO CON MATERIAL NUEVO + CHILE CORREGIDO
+Material nuevo en Drive (4 CÓRDOBA Día 2/3/4, 5 ROSARIO Día 6/7). Render máxima calidad (1080p, x264 CRF 16, hasta 14–20 Mbps), color natural.
+- Córdoba 1+2 (24/12 19:00): + cena del día 2 → nuevo X4LvO8mG8S0 · viejo 4bR81G-Zjf4 en Privado.
+- Córdoba fecha 4 (25/12 19:00): + salida después del show → nuevo OM642cRB-q4 · viejo bBSS4glPLtI en Privado.
+- Últimos días Córdoba (26/12 19:00): + arranque "nos levantamos a las 5 de la tarde" + noche → nuevo Tezy59pc55Q · viejo o9nqHFruGic en Privado.
+- Rosario (28/12 19:00): ahora 14:12 con la fecha + noche en Rosario + varados (Monumento a la Bandera, torre, feria, experiencia inmersiva).
+- Chile: el duplicado de Chau Chile con color viejo (0dXFbNovpks, subido por Buffer) pasó a Privado; queda el bueno (AIRdXZraSA0).
+- Últimos días en Santiago (21/12) re-renderizado con color natural → reemplazo.
+- El día del Open Mic en Santiago (22/12, color viejo vía Buffer): pendiente; Drive dio "cuota excedida" para bajar los originales.
