@@ -136,4 +136,4 @@ Material nuevo en Drive (4 CÓRDOBA Día 2/3/4, 5 ROSARIO Día 6/7). Render máx
 - Rosario (28/12 19:00): nuevo BwphLAvQw-M · viejo DPFygXP_ntA en Privado. Ahora 14:13 con la fecha + noche en Rosario + varados (Monumento a la Bandera, torre, feria, experiencia inmersiva).
 - Chile: el duplicado de Chau Chile con color viejo (0dXFbNovpks, subido por Buffer) pasó a Privado; queda el bueno (AIRdXZraSA0).
 - Últimos días en Santiago: versión nueva con color natural publicada (23/12) · la vieja (3YNbJpr94XI) en Privado.
-- El día del Open Mic en Santiago (22/12, color viejo vía Buffer): pendiente; Drive dio "cuota excedida" para bajar los originales.
+- El día del Open Mic en Santiago: versión nueva con color natural publicada el 24/12 (1xv6jnjZpHo) · la vieja (wQoRubdAxN4) en Privado.
