@@ -133,7 +133,7 @@ Material nuevo en Drive (4 CÓRDOBA Día 2/3/4, 5 ROSARIO Día 6/7). Render máx
 - Córdoba 1+2 (24/12 19:00): + cena del día 2 → nuevo X4LvO8mG8S0 · viejo 4bR81G-Zjf4 en Privado.
 - Córdoba fecha 4 (25/12 19:00): + salida después del show → nuevo OM642cRB-q4 · viejo bBSS4glPLtI en Privado.
 - Últimos días Córdoba (26/12 19:00): + arranque "nos levantamos a las 5 de la tarde" + noche → nuevo Tezy59pc55Q · viejo o9nqHFruGic en Privado.
-- Rosario (28/12 19:00): ahora 14:12 con la fecha + noche en Rosario + varados (Monumento a la Bandera, torre, feria, experiencia inmersiva).
+- Rosario (28/12 19:00): nuevo BwphLAvQw-M · viejo DPFygXP_ntA en Privado. Ahora 14:13 con la fecha + noche en Rosario + varados (Monumento a la Bandera, torre, feria, experiencia inmersiva).
 - Chile: el duplicado de Chau Chile con color viejo (0dXFbNovpks, subido por Buffer) pasó a Privado; queda el bueno (AIRdXZraSA0).
-- Últimos días en Santiago (21/12) re-renderizado con color natural → reemplazo.
+- Últimos días en Santiago: versión nueva con color natural publicada (23/12) · la vieja (3YNbJpr94XI) en Privado.
 - El día del Open Mic en Santiago (22/12, color viejo vía Buffer): pendiente; Drive dio "cuota excedida" para bajar los originales.
